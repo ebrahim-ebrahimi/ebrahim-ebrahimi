@@ -15,12 +15,13 @@ My page is **updating...**
     <ul>
       <li>Python</li>
       <li>JavaScript</li>
-      <li>Git</li>
+      <li>Git</li><li>DataBase</li>
       <!-- <li>Bootstrap</li> -->
-      <!-- <li>Tailwind</li> -->
+      <!-- <li>----Tailwind</li> -->
     </ul>
   </li>
   <li>Machine Learning <em>(coming soon: Deep Learning & Reinforcement Learning...)</em></li>
 </ul>
 
 <img src="https://github-readme-stats.vercel.app/api?username=ebrahim-ebrahimi&show_icons=true&theme=radical">
+
